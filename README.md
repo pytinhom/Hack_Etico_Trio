@@ -15,7 +15,7 @@ Nosso projeto tem como objetivo ajudar diretamente os alunos com dificuldades e 
 ![alt text](image-1.png)
 
 ----------------------------------------------------------------------------------------
-bara nosso minigame rodar e nescessario fazer o dowload das seguntes blibliotecas
+para nosso minigame rodar e nescessario fazer o dowload das seguntes blibliotecas
 
 #include <stdio.h>
 .
